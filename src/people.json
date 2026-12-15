@@ -1,0 +1,595 @@
+[
+  {
+    "id": 0,
+    "photo": 0,
+    "name": "Luísa",
+    "age": 26,
+    "city": "Rio de Janeiro",
+    "country": "Brasil",
+    "code": "BR",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Natureza",
+      "Praia",
+      "Fotografia",
+      "Música"
+    ],
+    "languages": [
+      "Português",
+      "Inglês"
+    ],
+    "bio": "Moro a uma pedalada da praia. Faço playlists tão longas que sempre acabo voltando a pé.",
+    "category": "Natureza",
+    "caption": "Onde o sol se põe mais bonito?",
+    "alt": "Dois surfistas na beira do mar ao pôr do sol em Ipanema."
+  },
+  {
+    "id": 1,
+    "photo": 1,
+    "name": "Matteo",
+    "age": 29,
+    "city": "Roma",
+    "country": "Itália",
+    "code": "IT",
+    "gender": "Homem",
+    "online": false,
+    "looking": "Relacionamento",
+    "interests": [
+      "Pets",
+      "Viagens",
+      "Cinema"
+    ],
+    "languages": [
+      "Italiano",
+      "Inglês",
+      "Espanhol"
+    ],
+    "bio": "Adotei o Pesto há dois anos. Desde então, só marco viagens em que ele também pode ir.",
+    "category": "Pets",
+    "caption": "Que nome você daria pra essa figura?",
+    "alt": "Golden retriever com a cabeça para fora da janela do carro."
+  },
+  {
+    "id": 2,
+    "photo": 2,
+    "name": "Yuki",
+    "age": 25,
+    "city": "Tóquio",
+    "country": "Japão",
+    "code": "JP",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Viagens",
+      "Fotografia",
+      "Arte",
+      "Comida"
+    ],
+    "languages": [
+      "Japonês",
+      "Inglês"
+    ],
+    "bio": "Fotografo as ruas de Tóquio depois do trabalho. Tenho um mapa só de lugares pra comer de madrugada.",
+    "category": "Viagens",
+    "caption": "Qual cidade ganha vida à noite?",
+    "alt": "Rua de Tóquio com lanternas vermelhas refletidas no chão molhado."
+  },
+  {
+    "id": 3,
+    "photo": 3,
+    "name": "Jordan",
+    "age": 28,
+    "city": "Nova York",
+    "country": "Estados Unidos",
+    "code": "US",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Comida",
+      "Café",
+      "Música",
+      "Esportes"
+    ],
+    "languages": [
+      "Inglês",
+      "Espanhol"
+    ],
+    "bio": "Todo sábado testo uma cafeteria nova no Brooklyn. Aceito dicas pra minha próxima parada.",
+    "category": "Comida",
+    "caption": "O que você pede no primeiro café?",
+    "alt": "Dois cappuccinos e um croissant em uma mesa de madeira."
+  },
+  {
+    "id": 4,
+    "photo": 4,
+    "name": "Tiago",
+    "age": 27,
+    "city": "Porto",
+    "country": "Portugal",
+    "code": "PT",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Natureza",
+      "Trilhas",
+      "Viagens",
+      "Esportes"
+    ],
+    "languages": [
+      "Português",
+      "Inglês"
+    ],
+    "bio": "Na mochila sempre levo um baralho e um pacote de bolachas. Já fiz bons amigos dividindo os dois.",
+    "category": "Natureza",
+    "caption": "Qual vista valeu a subida pra você?",
+    "alt": "Pessoa de casaco amarelo diante de um lago cercado por montanhas."
+  },
+  {
+    "id": 5,
+    "photo": 5,
+    "name": "Maya",
+    "age": 26,
+    "city": "Londres",
+    "country": "Reino Unido",
+    "code": "GB",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Música",
+      "Dança",
+      "Arte"
+    ],
+    "languages": [
+      "Inglês",
+      "Francês"
+    ],
+    "bio": "Eu sou a amiga que compra ingresso pra ver a banda de abertura e sai de lá com uma camiseta.",
+    "category": "Música",
+    "caption": "Qual show você queria reviver?",
+    "alt": "Plateia de braços erguidos sob as luzes roxas e rosas de um show."
+  },
+  {
+    "id": 6,
+    "photo": 6,
+    "name": "Minjun",
+    "age": 26,
+    "city": "Seul",
+    "country": "Coreia do Sul",
+    "code": "KR",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Relacionamento",
+    "interests": [
+      "Comida",
+      "Cinema",
+      "Viagens"
+    ],
+    "languages": [
+      "Coreano",
+      "Inglês"
+    ],
+    "bio": "Cozinho pra relaxar e sempre erro a quantidade de macarrão. Aqui em casa cabe mais um pra jantar.",
+    "category": "Comida",
+    "caption": "Quanta pimenta vai no seu lámen?",
+    "alt": "Tigela de lámen com ovo e macarrão sendo levantado por hashis."
+  },
+  {
+    "id": 7,
+    "photo": 7,
+    "name": "Camille",
+    "age": 28,
+    "city": "Paris",
+    "country": "França",
+    "code": "FR",
+    "gender": "Mulher",
+    "online": false,
+    "looking": "Amizade",
+    "interests": [
+      "Viagens",
+      "Arte",
+      "Café",
+      "Livros"
+    ],
+    "languages": [
+      "Francês",
+      "Inglês",
+      "Italiano"
+    ],
+    "bio": "Desenho fachadas num caderninho de bolso. Me manda uma foto da sua rua que eu tento desenhar também.",
+    "category": "Viagens",
+    "caption": "Onde você me levaria na sua cidade?",
+    "alt": "Torre Eiffel vista entre prédios de uma rua de Paris."
+  },
+  {
+    "id": 8,
+    "photo": 8,
+    "name": "Priya",
+    "age": 27,
+    "city": "Mumbai",
+    "country": "Índia",
+    "code": "IN",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Pets",
+      "Livros",
+      "Comida"
+    ],
+    "languages": [
+      "Hindi",
+      "Inglês",
+      "Marata"
+    ],
+    "bio": "Leio mistérios com um gato dormindo no colo. Às vezes fico até o final do livro só pra não acordar o chefe.",
+    "category": "Pets",
+    "caption": "Seu pet também é dono da cama?",
+    "alt": "Gatinho laranja dormindo em um cobertor claro."
+  },
+  {
+    "id": 9,
+    "photo": 9,
+    "name": "Julián",
+    "age": 29,
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "code": "AR",
+    "gender": "Homem",
+    "online": false,
+    "looking": "Relacionamento",
+    "interests": [
+      "Música",
+      "Cinema",
+      "Dança"
+    ],
+    "languages": [
+      "Espanhol",
+      "Português"
+    ],
+    "bio": "Toco baixo numa banda de amigos. Aprendi português ouvindo discos da minha avó.",
+    "category": "Música",
+    "caption": "Qual disco você ouve sem pular nada?",
+    "alt": "Disco de vinil em uma vitrola ao lado de fones de ouvido."
+  },
+  {
+    "id": 10,
+    "photo": 10,
+    "name": "Renata",
+    "age": 25,
+    "city": "Tulum",
+    "country": "México",
+    "code": "MX",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Viagens",
+      "Praia",
+      "Natureza",
+      "Fotografia"
+    ],
+    "languages": [
+      "Espanhol",
+      "Inglês"
+    ],
+    "bio": "Coleciono cartões-postais e ainda mando cartas pelo correio. Minha letra melhorou bastante com a prática.",
+    "category": "Viagens",
+    "caption": "Pra qual praia você sempre volta?",
+    "alt": "Mar azul-turquesa e ruínas de Tulum sobre a falésia."
+  },
+  {
+    "id": 11,
+    "photo": 11,
+    "name": "Felix",
+    "age": 30,
+    "city": "Berlim",
+    "country": "Alemanha",
+    "code": "DE",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Arte",
+      "Fotografia",
+      "Café",
+      "Viagens"
+    ],
+    "languages": [
+      "Alemão",
+      "Inglês"
+    ],
+    "bio": "Uso uma câmera que era do meu pai. A melhor parte de revelar o filme é descobrir fotos que eu nem lembrava de ter tirado.",
+    "category": "Arte",
+    "caption": "Qual foto você colocaria na parede?",
+    "alt": "Câmera analógica sobre um mapa em uma mesa de café."
+  },
+  {
+    "id": 12,
+    "photo": 12,
+    "name": "Finn",
+    "age": 26,
+    "city": "Sydney",
+    "country": "Austrália",
+    "code": "AU",
+    "gender": "Homem",
+    "online": false,
+    "looking": "Ambos",
+    "interests": [
+      "Esportes",
+      "Praia",
+      "Natureza"
+    ],
+    "languages": [
+      "Inglês",
+      "Espanhol"
+    ],
+    "bio": "Surfo desde pequeno e estou aprendendo a dançar salsa. Meu equilíbrio funciona melhor na água.",
+    "category": "Esportes",
+    "caption": "Qual dessas pranchas é a sua cara?",
+    "alt": "Pranchas de surfe coloridas na areia sob um coqueiro."
+  },
+  {
+    "id": 13,
+    "photo": 13,
+    "name": "Elif",
+    "age": 27,
+    "city": "Istambul",
+    "country": "Turquia",
+    "code": "TR",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Relacionamento",
+    "interests": [
+      "Viagens",
+      "Fotografia",
+      "Trilhas"
+    ],
+    "languages": [
+      "Turco",
+      "Inglês",
+      "Alemão"
+    ],
+    "bio": "Tenho medo de altura, mas acordei às quatro da manhã pra ver os balões. Agora quero criar coragem pra subir.",
+    "category": "Viagens",
+    "caption": "Você encararia um voo de balão?",
+    "alt": "Balões coloridos sobre a Capadócia ao nascer do sol."
+  },
+  {
+    "id": 14,
+    "photo": 14,
+    "name": "Tobi",
+    "age": 28,
+    "city": "Lagos",
+    "country": "Nigéria",
+    "code": "NG",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Esportes",
+      "Música",
+      "Cinema"
+    ],
+    "languages": [
+      "Inglês",
+      "Iorubá"
+    ],
+    "bio": "Jogo basquete com meus vizinhos aos domingos. A gente leva a escolha da música mais a sério que o placar.",
+    "category": "Esportes",
+    "caption": "Quem você chama pra jogar em dupla?",
+    "alt": "Quadra de basquete ao ar livre com palmeiras ao entardecer."
+  },
+  {
+    "id": 15,
+    "photo": 15,
+    "name": "Mali",
+    "age": 27,
+    "city": "Chiang Mai",
+    "country": "Tailândia",
+    "code": "TH",
+    "gender": "Mulher",
+    "online": false,
+    "looking": "Ambos",
+    "interests": [
+      "Natureza",
+      "Trilhas",
+      "Comida",
+      "Viagens"
+    ],
+    "languages": [
+      "Tailandês",
+      "Inglês"
+    ],
+    "bio": "Aprendi com a minha mãe a preparar um piquenique pra qualquer trilha. O desafio é esperar até chegar lá pra comer.",
+    "category": "Natureza",
+    "caption": "Você pula de uma vez ou testa a água?",
+    "alt": "Cachoeira em meio à mata com uma piscina natural azul."
+  },
+  {
+    "id": 16,
+    "photo": 16,
+    "name": "Riley",
+    "age": 28,
+    "city": "Galway",
+    "country": "Irlanda",
+    "code": "IE",
+    "gender": "Não binário",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Arte",
+      "Livros",
+      "Café",
+      "Pets"
+    ],
+    "languages": [
+      "Inglês",
+      "Irlandês"
+    ],
+    "bio": "Escrevo contos em viagens de trem. Cada passageiro que senta ao meu lado acaba virando personagem.",
+    "category": "Arte",
+    "caption": "Que livro combina com dia de chuva?",
+    "alt": "Livro aberto e caneca junto a uma janela com gotas de chuva."
+  },
+  {
+    "id": 18,
+    "photo": 18,
+    "name": "Amani",
+    "age": 30,
+    "city": "Nairóbi",
+    "country": "Quênia",
+    "code": "KE",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Natureza",
+      "Fotografia",
+      "Viagens"
+    ],
+    "languages": [
+      "Suaíli",
+      "Inglês"
+    ],
+    "bio": "Passo horas tentando fotografar animais. Ainda assim, a minha melhor foto foi tirada pela janela do ônibus.",
+    "category": "Natureza",
+    "caption": "Qual bicho você sonha ver de perto?",
+    "alt": "Girafa na savana iluminada pelo sol baixo."
+  },
+  {
+    "id": 19,
+    "photo": 19,
+    "name": "Pablo",
+    "age": 32,
+    "city": "Madri",
+    "country": "Espanha",
+    "code": "ES",
+    "gender": "Homem",
+    "online": false,
+    "looking": "Relacionamento",
+    "interests": [
+      "Comida",
+      "Esportes",
+      "Música"
+    ],
+    "languages": [
+      "Espanhol",
+      "Italiano",
+      "Inglês"
+    ],
+    "bio": "Faço pizza em casa toda sexta. Tenho uma massa de fermentação natural que já sobreviveu a três mudanças.",
+    "category": "Comida",
+    "caption": "Qual sabor vai na sua metade?",
+    "alt": "Pizza recém-assada com tomate, queijo derretido e manjericão."
+  },
+  {
+    "id": 20,
+    "photo": 20,
+    "name": "Haru",
+    "age": 27,
+    "city": "Quioto",
+    "country": "Japão",
+    "code": "JP",
+    "gender": "Homem",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Natureza",
+      "Fotografia",
+      "Esportes"
+    ],
+    "languages": [
+      "Japonês",
+      "Inglês"
+    ],
+    "bio": "Vou de bicicleta a quase todo lugar. Na primavera saio dez minutos antes só pra dar uma volta sob as cerejeiras.",
+    "category": "Natureza",
+    "caption": "Qual estação deixa sua rua mais linda?",
+    "alt": "Cerejeiras floridas sobre uma rua com bicicletas no Japão."
+  },
+  {
+    "id": 21,
+    "photo": 21,
+    "name": "Valentina",
+    "age": 28,
+    "city": "Cartagena",
+    "country": "Colômbia",
+    "code": "CO",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Ambos",
+    "interests": [
+      "Viagens",
+      "Dança",
+      "Arte",
+      "Praia"
+    ],
+    "languages": [
+      "Espanhol",
+      "Português",
+      "Inglês"
+    ],
+    "bio": "Pinto murais e ensino meus amigos a dançar cumbia. Me mostra uma cor que te lembra a sua cidade?",
+    "category": "Viagens",
+    "caption": "De que cor você pintaria sua casa?",
+    "alt": "Casas de fachadas coloridas e flores em uma rua colombiana."
+  },
+  {
+    "id": 22,
+    "photo": 22,
+    "name": "Noah",
+    "age": 29,
+    "city": "Calgary",
+    "country": "Canadá",
+    "code": "CA",
+    "gender": "Homem",
+    "online": false,
+    "looking": "Relacionamento",
+    "interests": [
+      "Natureza",
+      "Trilhas",
+      "Fotografia",
+      "Viagens"
+    ],
+    "languages": [
+      "Inglês",
+      "Francês"
+    ],
+    "bio": "Aprendi a reconhecer constelações acampando com meu irmão. Hoje levo uma garrafa de chocolate quente pras noites de espera.",
+    "category": "Natureza",
+    "caption": "Por qual vista você viraria a noite?",
+    "alt": "Aurora boreal verde refletida em um lago entre montanhas."
+  },
+  {
+    "id": 23,
+    "photo": 23,
+    "name": "Sora",
+    "age": 26,
+    "city": "Busan",
+    "country": "Coreia do Sul",
+    "code": "KR",
+    "gender": "Mulher",
+    "online": true,
+    "looking": "Amizade",
+    "interests": [
+      "Arte",
+      "Café",
+      "Música"
+    ],
+    "languages": [
+      "Coreano",
+      "Japonês",
+      "Inglês"
+    ],
+    "bio": "Faço cerâmica aos sábados. A minha primeira caneca virou um vasinho e continua sendo minha peça favorita.",
+    "category": "Arte",
+    "caption": "O que você faria com um pouco de argila?",
+    "alt": "Vasos e canecas de cerâmica rosa em uma bancada de ateliê."
+  }
+]

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 104">
+ <defs>
+  <radialGradient id="sea" cx=".38" cy=".22" r=".84"><stop stop-color="#58ddff"/><stop offset=".57" stop-color="#269bff"/><stop offset="1" stop-color="#1954ee"/></radialGradient>
+  <linearGradient id="land" x2=".3" y2="1"><stop stop-color="#88f599"/><stop offset=".7" stop-color="#39df8b"/><stop offset="1" stop-color="#02bd92"/></linearGradient>
+  <clipPath id="round"><circle cx="52" cy="52" r="49"/></clipPath>
+ </defs>
+ <g clip-path="url(#round)">
+  <circle cx="52" cy="52" r="49" fill="url(#sea)"/>
+  <path fill="url(#land)" d="M-4 30Q3 0 44-3Q60 19 40 19C26 19 35 32 22 34Q9 37 14 46Q17 52 3 56L-8 50ZM83 1Q87 16 76 18C67 21 67 31 81 33Q94 34 88 44C82 53 90 60 107 55L108 16ZM108 70C86 73 88 61 79 64Q71 66 73 73C78 84 53 77 56 90Q56 98 50 104L97 107ZM-1 59Q9 58 13 62C19 70 32 63 34 73Q35 77 30 83C25 91 37 93 35 103L-8 99Z"/>
+  <path d="M12 25Q48-17 87 19Q51-5 12 25" fill="white" opacity=".4"/>
+ </g>
+ <g fill="#0b2549">
+  <rect x="29" y="39" width="9" height="16" rx="4.5"/><rect x="66" y="39" width="9" height="16" rx="4.5"/>
+  <path d="M44 56Q52 66 60 56" stroke="#0b2549" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+ </g>
+ <g fill="white"><circle cx="32.6" cy="43" r="1.7"/><circle cx="69.6" cy="43" r="1.7"/></g>
+ <g fill="#ffaca9"><ellipse cx="25" cy="57" rx="5.6" ry="3"/><ellipse cx="79" cy="57" rx="5.6" ry="3"/></g>
+</svg>
